@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.d
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# STM32CubeMX backup
+*.bak
+*.ioc.bak
+
+# Local environment
+.env
+*.local
